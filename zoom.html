@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Image Javascript Zoom effect</title>
+</head>
+<style>
+
+img { 
+    cursor: zoom-in;
+}
+
+</style>
+
+
+
+<body>
+    <h1>Click on an image to zoom in</h1>
+</div>
+   <img src="yourimage.jpg" alt="donut1" width="200px" height="200px">
+   <img src="donut2.png" alt="donut2" width="200px" height="200px">
+   <img src="donut3.gpeg" alt="donut3" width="200px" height="200px">
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+
+<script>
+           function zoomIn(element) {
+            element.style.zoom = '300%';
+           }
+           function zoomOut (element) {
+               element.style.zoom = '100%';
+
+           }
+           document.body.addEventListener('click', function(event) {
+              const target = event.target;
+              if(target.matches('img')) {
+                   if(target.style.zoom === '300%') {
+                    zoomOut(target);
+                           target.style.cursor = 'zoom-in';
+                   }   else {
+                    zoomIn(target);
+                    target.style.cursor = 'zoom-out';
+
+                   }
+
+              }
+
+
+
+           })
+</script>
+</body>
+
+
+
+</html>
